@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>30-Day Remote Onboarding Plan | Intern Success Roadmap</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #f0f4fa 0%, #e4eaf1 100%);
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            padding: 2rem 1.5rem;
+            color: #1e2f3c;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* header */
+        .hero {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .badge {
+            background: #1e5a6b;
+            color: white;
+            padding: 0.3rem 1rem;
+            border-radius: 40px;
+            font-size: 0.7rem;
+            display: inline-block;
+            margin-bottom: 0.8rem;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #1f5268, #2c7f6b);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .sub {
+            color: #4d6e88;
+            margin-top: 0.3rem;
+            font-size: 0.9rem;
+        }
+
+        /* week grid */
+        .week-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        .week-card {
+            background: white;
+            border-radius: 1.4rem;
+            overflow: hidden;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.04);
+            border: 1px solid #e2eef5;
+            transition: transform 0.1s;
+        }
+
+        .week-header {
+            background: #1f5e6e;
+            color: white;
+            padding: 0.8rem;
+            text-align: center;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .week-content {
+            padding: 1rem;
+            font-size: 0.75rem;
+        }
+
+        .milestone-list {
+            list-style: none;
+        }
+
+        .milestone-list li {
+            margin-bottom: 0.6rem;
+            padding-left: 1rem;
+            position: relative;
+        }
+
+        .milestone-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #2c8f6e;
+            font-weight: bold;
+        }
+
+        /* tools & access grid */
+        .tools-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 1.5rem;
+            padding: 1.2rem 1.4rem;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.03);
+            border: 1px solid #e5edf5;
+        }
+
+        .card h2 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            border-left: 4px solid #2c8f6e;
+            padding-left: 0.7rem;
+        }
+
+        .tool-tag {
+            background: #eef3fc;
+            border-radius: 2rem;
+            padding: 0.2rem 0.8rem;
+            display: inline-block;
+            font-size: 0.7rem;
+            margin: 0.2rem 0.3rem;
+        }
+
+        /* schedule table */
+        .schedule-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.75rem;
+        }
+
+        .schedule-table th, .schedule-table td {
+            padding: 8px 6px;
+            text-align: left;
+            border-bottom: 1px solid #e2eaf0;
+        }
+
+        .schedule-table th {
+            background: #eef3fa;
+            font-weight: 700;
+        }
+
+        .welcome-banner {
+            background: #eef7f2;
+            border-radius: 1rem;
+            padding: 0.8rem;
+            margin-top: 1rem;
+            font-size: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            flex-wrap: wrap;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.7rem;
+            color: #6b8ba8;
+        }
+
+        @media (max-width: 880px) {
+            .week-grid {
+                grid-template-columns: 1fr;
+            }
+            .tools-section {
+                grid-template-columns: 1fr;
+            }
+        }
+        .highlight {
+            background: #fef7e0;
+            border-radius: 1rem;
+            padding: 0.3rem 0.8rem;
+        }
+        button {
+            background: #2c8f6e;
+            border: none;
+            padding: 0.4rem 1rem;
+            border-radius: 2rem;
+            color: white;
+            font-size: 0.7rem;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <div class="badge">🌱 REMOTE ONBOARDING · 30-DAY INTERN PROGRAM</div>
+        <h1>Intern Success Roadmap</h1>
+        <div class="sub">Structured plan for Day 1 to Day 30 · Tools · Mentorship · Milestones · Productivity & belonging</div>
+    </div>
+
+    <!-- 30-Day Overview: 4 weeks -->
+    <div class="week-grid">
+        <div class="week-card">
+            <div class="week-header">Week 1 · Foundation & Welcome</div>
+            <div class="week-content">
+                <ul class="milestone-list">
+                    <li>Welcome call + team intro (30 min)</li>
+                    <li>Set up laptop, Slack, Zoom, VS Code</li>
+                    <li>Access to GitHub, Jira, Notion, Gmail</li>
+                    <li>Review company handbook & security policy</li>
+                    <li>Complete "Intern Buddy" pairing</li>
+                    <li>First small contribution (docs/readme fix)</li>
+                </ul>
+                <div class="highlight" style="margin-top:8px;">🎯 Milestone: All access granted + first PR merged</div>
+            </div>
+        </div>
+        <div class="week-card">
+            <div class="week-header">Week 2 · Shadow & Learn</div>
+            <div class="week-content">
+                <ul class="milestone-list">
+                    <li>Shadow senior dev in sprint planning</li>
+                    <li>Pair programming sessions (2x per week)</li>
+                    <li>Complete internal "Product 101" training</li>
+                    <li>Start onboarding project: small feature/bug</li>
+                    <li>Weekly 1:1 with mentor</li>
+                </ul>
+                <div class="highlight" style="margin-top:8px;">🎯 Milestone: Deliver first functional code to staging</div>
+            </div>
+        </div>
+        <div class="week-card">
+            <div class="week-header">Week 3 · Ownership & Collaboration</div>
+            <div class="week-content">
+                <ul class="milestone-list">
+                    <li>Take ownership of a small user story</li>
+                    <li>Participate in daily standups actively</li>
+                    <li>Write technical documentation</li>
+                    <li>Present learnings in team demo</li>
+                    <li>Request code reviews & feedback cycle</li>
+                </ul>
+                <div class="highlight" style="margin-top:8px;">🎯 Milestone: Feature deployed to production</div>
+            </div>
+        </div>
+        <div class="week-card">
+            <div class="week-header">Week 4 · Independence & Retro</div>
+            <div class="week-content">
+                <ul class="milestone-list">
+                    <li>Lead a minor improvement initiative</li>
+                    <li>Attend cross-team meeting (design/PM)</li>
+                    <li>Final 30-day retrospective with mentor</li>
+                    <li>Set goals for next quarter</li>
+                    <li>Present learnings to leadership</li>
+                </ul>
+                <div class="highlight" style="margin-top:8px;">🎯 Milestone: Full integration into engineering workflow</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tools & Access + Key Introductions -->
+    <div class="tools-section">
+        <div class="card">
+            <h2>🔧 Tools & Access Rights (Day 1 Checklist)</h2>
+            <div>
+                <span class="tool-tag">Slack (all channels)</span>
+                <span class="tool-tag">Zoom / Google Meet</span>
+                <span class="tool-tag">GitHub (read/write intern role)</span>
+                <span class="tool-tag">Jira (view + comment)</span>
+                <span class="tool-tag">Notion (wiki + intern docs)</span>
+                <span class="tool-tag">1Password (shared vault)</span>
+                <span class="tool-tag">Google Workspace</span>
+                <span class="tool-tag">VS Code / IntelliJ license</span>
+                <span class="tool-tag">VPN / SSO</span>
+                <span class="tool-tag">Miro (whiteboarding)</span>
+            </div>
+            <div style="margin-top: 10px; font-size:0.7rem;">✅ Access requested 2 days before start date · IT ticket tracked</div>
+        </div>
+
+        <div class="card">
+            <h2>👥 Key Team Introductions</h2>
+            <ul style="font-size:0.8rem; list-style:none;">
+                <li>🌟 <strong>Mentor:</strong> Sarah Chen (Senior Full Stack) — weekly 1:1s</li>
+                <li>🌟 <strong>Buddy:</strong> Marcus Lee (Junior Dev) — daily informal chats</li>
+                <li>🌟 <strong>Engineering Manager:</strong> David Okafor — sprint alignment</li>
+                <li>🌟 <strong>Product Owner:</strong> Elena Rossi — domain context</li>
+                <li>🌟 <strong>HR / Onboarding lead:</strong> Jamie Park (paperwork, wellness)</li>
+                <li>🌟 <strong>Design Partner:</strong> Aisha Khan (collab on UI tasks)</li>
+            </ul>
+            <div class="welcome-banner" style="margin-top:10px;">
+                💡 Buddy system: 15-min daily check-in for first 2 weeks.
+            </div>
+        </div>
+    </div>
+
+    <!-- First Week Detailed Schedule -->
+    <div class="card">
+        <h2>📅 First Week Schedule (Day-by-Day)</h2>
+        <table class="schedule-table">
+            <thead>
+                <tr><th>Day</th><th>Focus</th><th>Activities & Meetings</th><th>Deliverable</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Day 1</td><td>Welcome & Setup</td><td>Welcome session (9am), IT setup, slack intro, company all-hands, buddy lunch (virtual)</td><td>Laptop ready, first slack message</td></tr>
+                <tr><td>Day 2</td><td>Culture & Tools</td><td>Team standup, handbook quiz, GitHub training, Jira tutorial, meet with mentor</td><td>Create test PR, Jira task assigned</td></tr>
+                <tr><td>Day 3</td><td>Product & Domain</td><td>Product walkthrough with PM, shadow support ticket, architecture overview</td><td>Write a summary doc of product flow</td></tr>
+                <tr><td>Day 4</td><td>Development Environment</td><td>Set up local dev environment, run test suite, fix a small bug (guided)</td><td>Local app running, first bug fix</td></tr>
+                <tr><td>Day 5</td><td>First Contribution & Retro</td><td>Submit PR, code review, weekly retro, team lunch & learns</td><td>PR merged (docs / low-priority bug)</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Milestone summary & check-in -->
+    <div class="tools-section" style="margin-top: 0.2rem;">
+        <div class="card">
+            <h2>📊 30-Day Success Metrics (KPIs)</h2>
+            <ul style="font-size:0.8rem;">
+                <li>✅ 100% of required access tools granted by Day 2</li>
+                <li>✅ At least 3 PRs merged by end of Week 3</li>
+                <li>✅ Attend 4 team meetings + present one update</li>
+                <li>✅ Complete mandatory security & compliance training</li>
+                <li>✅ Positive feedback from buddy & mentor (survey score ≥ 4.5/5)</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h2>🎁 Perks & Welcoming Kit (Remote)</h2>
+            <div class="welcome-banner">
+                📦 Care package shipped before start: laptop stand, notebook, company swag, $200 remote stipend.
+                <button id="simulateChecklist">✅ Mark Day 1 Completed (Demo)</button>
+            </div>
+            <div id="checklistMsg" style="margin-top: 0.5rem; font-size:0.7rem;"></div>
+            <div style="margin-top: 0.6rem;">✨ Weekly coffee chats with executive team & random lunch roulette.</div>
+        </div>
+    </div>
+
+    <footer>
+        🧩 Onboarding plan inspired by GitLab & remote-first best practices. Regular feedback loops ensure intern feels engaged and productive from Day 1.
+    </footer>
+</div>
+<script>
+    const btn = document.getElementById('simulateChecklist');
+    const msgDiv = document.getElementById('checklistMsg');
+    btn.addEventListener('click', () => {
+        msgDiv.innerHTML = "🌟 Day 1 marked complete! Welcome message sent, tools access verified, buddy assigned. Next: Day 2 setup.";
+        msgDiv.style.color = "#1f6e5c";
+        btn.disabled = true;
+        btn.style.opacity = "0.6";
+        setTimeout(() => {
+            msgDiv.innerHTML = "";
+            btn.disabled = false;
+            btn.style.opacity = "1";
+        }, 4000);
+    });
+</script>
+</body>
+</html>

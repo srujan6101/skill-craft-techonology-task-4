@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Performance Appraisal | Communication Growth Plan</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #f0f4fa 0%, #e4eaf2 100%);
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            padding: 2rem 1.5rem;
+            color: #1a2c3a;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        /* header */
+        .hero {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .badge {
+            background: #1e5a6e;
+            color: white;
+            padding: 0.3rem 1rem;
+            border-radius: 40px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 0.8rem;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #1f5468, #2a8b74);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .sub {
+            color: #4a6e8a;
+            margin-top: 0.3rem;
+            font-size: 0.9rem;
+        }
+
+        /* main grid */
+        .appraisal-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.8rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 1.6rem;
+            padding: 1.5rem;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+            border: 1px solid #e2ecf5;
+            margin-bottom: 1.5rem;
+        }
+
+        .card h2 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            border-left: 4px solid #2a8b74;
+            padding-left: 0.7rem;
+        }
+
+        .employee-info {
+            background: #eef3fc;
+            border-radius: 1.2rem;
+            padding: 1rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .rating-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.8rem;
+            flex-wrap: wrap;
+        }
+
+        .rating-label {
+            font-weight: 600;
+            font-size: 0.85rem;
+        }
+
+        .stars {
+            color: #f4b942;
+            letter-spacing: 2px;
+        }
+
+        .feedback-box {
+            background: #fef7e0;
+            border-radius: 1.2rem;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-left: 5px solid #e67e22;
+        }
+
+        .kpi-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.8rem;
+        }
+
+        .kpi-table th,
+        .kpi-table td {
+            padding: 10px 8px;
+            text-align: left;
+            border-bottom: 1px solid #e2eaf0;
+        }
+
+        .kpi-table th {
+            background: #eef3fa;
+            font-weight: 700;
+        }
+
+        .progress-bar {
+            background: #e2e8f0;
+            border-radius: 30px;
+            height: 8px;
+            width: 100%;
+            margin-top: 4px;
+        }
+
+        .progress-fill {
+            background: #2a8b74;
+            width: 0%;
+            height: 8px;
+            border-radius: 30px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #eef3fc;
+            border-radius: 30px;
+            padding: 0.2rem 0.7rem;
+            font-size: 0.7rem;
+            margin-right: 0.5rem;
+        }
+
+        button {
+            background: #2a8b74;
+            border: none;
+            padding: 0.6rem 1.2rem;
+            border-radius: 2rem;
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.15s;
+            width: 100%;
+            font-size: 0.85rem;
+        }
+
+        button:hover {
+            background: #1e6a58;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.7rem;
+            color: #6e8aa8;
+        }
+
+        @media (max-width: 880px) {
+            .appraisal-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .signature {
+            margin-top: 1rem;
+            font-size: 0.7rem;
+            border-top: 1px dashed #cbdde9;
+            padding-top: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <div class="badge">📋 PERFORMANCE APPRAISAL · Q2 2025</div>
+        <h1>Employee Evaluation & Growth Plan</h1>
+        <div class="sub">Technically strong · Communication focus · Actionable KPIs for next quarter</div>
+    </div>
+
+    <div class="appraisal-grid">
+        <!-- LEFT COLUMN: Employee details, ratings, feedback -->
+        <div>
+            <div class="card">
+                <h2>👤 Employee Profile</h2>
+                <div class="employee-info">
+                    <div><strong>Name:</strong> Alex Rivera</div>
+                    <div><strong>Role:</strong> Senior Software Engineer (Backend)</div>
+                    <div><strong>Department:</strong> Engineering · Platform Team</div>
+                    <div><strong>Review Period:</strong> Jan 2025 – Mar 2025</div>
+                    <div><strong>Reviewer:</strong> Maya Chen, Engineering Manager</div>
+                </div>
+
+                <h2>⭐ Performance Ratings</h2>
+                <div class="rating-row">
+                    <span class="rating-label">Technical Excellence</span>
+                    <span class="stars">★★★★★ (5/5)</span>
+                </div>
+                <div class="rating-row">
+                    <span class="rating-label">Code Quality & Delivery</span>
+                    <span class="stars">★★★★★ (5/5)</span>
+                </div>
+                <div class="rating-row">
+                    <span class="rating-label">Problem Solving</span>
+                    <span class="stars">★★★★☆ (4.5/5)</span>
+                </div>
+                <div class="rating-row">
+                    <span class="rating-label">Communication & Collaboration</span>
+                    <span class="stars">★★☆☆☆ (2/5)</span>
+                </div>
+                <div class="rating-row">
+                    <span class="rating-label">Teamwork & Feedback</span>
+                    <span class="stars">★★★☆☆ (3/5)</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>📝 Strengths</h2>
+                <div>
+                    <span class="tag">🚀 Fast execution</span>
+                    <span class="tag">🔧 Architectural deep-dives</span>
+                    <span class="tag">📊 Debugging complex issues</span>
+                    <span class="tag">⚡ Mentors juniors technically</span>
+                </div>
+                <div style="margin-top: 1rem;">
+                    <p style="font-size:0.85rem;">Alex consistently delivers high-quality code ahead of deadlines. His technical decisions have improved system reliability by 25% this quarter.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- RIGHT COLUMN: Feedback, improvement areas, KPIs -->
+        <div>
+            <div class="card">
+                <h2>💬 Constructive Feedback (Communication Focus)</h2>
+                <div class="feedback-box">
+                    <strong>🔍 Observed behavior:</strong><br>
+                    Alex is exceptional technically but often uses overly complex jargon in cross-functional meetings. He tends to interrupt colleagues and struggles to translate technical trade-offs for non-engineers (PM, design). During sprint retrospectives, his feedback can be perceived as blunt, impacting team morale.
+                    <br><br>
+                    <strong>📌 Specific examples:</strong><br>
+                    • In a product demo, Alex used low-level code details instead of focusing on user value, causing confusion.<br>
+                    • Two instances where teammates felt dismissed during design discussions (lack of active listening).<br>
+                    • Avoids documentation and prefers verbal updates, leading to knowledge silos.
+                </div>
+                <div style="background: #eef3fc; border-radius: 1rem; padding: 0.8rem; margin-top: 0.5rem;">
+                    <strong>🎯 Development Goal:</strong> Improve cross-functional communication and active listening to become a technical leader, not just an individual contributor.
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>📊 KPIs for Next Quarter (90-Day Improvement Plan)</h2>
+                <table class="kpi-table">
+                    <thead>
+                        <tr><th>KPI</th><th>Target</th><th>Measurement</th><th>Progress</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Active listening score (peer feedback)</td>
+                            <td>≥ 4.0 / 5</td>
+                            <td>360° survey (3 peers, PM)</td>
+                            <td><div class="progress-bar"><div class="progress-fill" style="width: 40%;"></div></div> Baseline: 2.8</td>
+                        </tr>
+                        <tr>
+                            <td>Documentation contributions</td>
+                            <td>4 technical docs/quarter</td>
+                            <td>Confluence page count + review</td>
+                            <td><div class="progress-bar"><div class="progress-fill" style="width: 25%;"></div></div> 1 doc (Q1)</td>
+                        </tr>
+                        <tr>
+                            <td>Cross-team meeting clarity rating</td>
+                            <td>≥ 4.0 / 5</td>
+                            <td>PM & design feedback survey</td>
+                            <td><div class="progress-bar"><div class="progress-fill" style="width: 35%;"></div></div> Baseline: 2.5</td>
+                        </tr>
+                        <tr>
+                            <td>Reduce interrupt frequency</td>
+                            <td>Observed ≤ 1 per meeting</td>
+                            <td>Manager observation / retrospectives</td>
+                            <td><div class="progress-bar"><div class="progress-fill" style="width: 30%;"></div></div> </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div style="margin-top: 0.8rem; font-size:0.75rem; background:#f0f7f4; border-radius: 1rem; padding:0.6rem;">
+                    <strong>🏆 Success enablers:</strong> Bi-weekly communication coaching, peer feedback sessions, communication book club, and a dedicated "active listening" badge in team rituals.
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>🗓️ Action Plan & Timeline</h2>
+                <ul style="font-size:0.8rem; margin-left: 1.2rem; line-height:1.5;">
+                    <li><strong>Week 1-2:</strong> Enroll in "Effective Communication for Engineers" (LinkedIn Learning).</li>
+                    <li><strong>Weekly:</strong> 1:1 with manager focused on communication case studies.</li>
+                    <li><strong>Month 1:</strong> Lead a design review with pre-prepared "plain language" slides.</li>
+                    <li><strong>Month 2:</strong> Shadow PM in customer call to practice translating tech concepts.</li>
+                    <li><strong>Month 3:</strong> Retrospective with team to measure KPI improvements.</li>
+                </ul>
+                <button id="signOffBtn">✓ Sign Off & Acknowledge Plan</button>
+                <div id="signMessage" style="margin-top: 10px; font-size:0.7rem; text-align:center;"></div>
+                <div class="signature">
+                    Manager signature: Maya Chen (Electronic)<br>
+                    Employee signature: _______________ (pending)
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        🧩 Performance appraisal designed to balance technical strength with essential soft skills. KPIs track measurable improvement in communication and collaboration.
+    </footer>
+</div>
+<script>
+    const signBtn = document.getElementById('signOffBtn');
+    const msgDiv = document.getElementById('signMessage');
+    signBtn.addEventListener('click', () => {
+        msgDiv.innerHTML = "✅ Acknowledgment recorded. Alex has accepted the 90-day communication improvement plan. Next review: July 1st.";
+        signBtn.disabled = true;
+        signBtn.style.opacity = "0.6";
+        setTimeout(() => {
+            msgDiv.innerHTML = "";
+            signBtn.disabled = false;
+            signBtn.style.opacity = "1";
+        }, 5000);
+    });
+</script>
+</body>
+</html>

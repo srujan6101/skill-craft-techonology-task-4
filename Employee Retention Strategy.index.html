@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Retention Blueprint | Tech Industry · Mental Health · Career Growth</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #f1f5fc 0%, #e6ecf5 100%);
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            padding: 2rem 1.5rem;
+            color: #1a2c3c;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* header */
+        .hero {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .badge {
+            background: #1e4a5f;
+            color: #eef4ff;
+            padding: 0.3rem 1rem;
+            border-radius: 40px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 0.8rem;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #1f4f64, #308a72);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .sub {
+            color: #4b6e8a;
+            margin-top: 0.3rem;
+            font-size: 0.9rem;
+            max-width: 780px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* stats / reasons row */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat-card {
+            background: white;
+            border-radius: 1.4rem;
+            padding: 1rem;
+            text-align: center;
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.03);
+            border: 1px solid #e2ecf5;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #1e6f5c;
+        }
+
+        .stat-label {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            color: #6b8aa8;
+        }
+
+        /* main grid */
+        .retention-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.8rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 1.6rem;
+            padding: 1.4rem 1.5rem;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+            border: 1px solid #e2ecf5;
+            transition: transform 0.1s ease;
+        }
+
+        .card h2 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            border-left: 4px solid #308a72;
+            padding-left: 0.7rem;
+        }
+
+        .reason-list {
+            list-style: none;
+        }
+
+        .reason-list li {
+            margin-bottom: 0.9rem;
+            padding-left: 1.3rem;
+            position: relative;
+            font-size: 0.85rem;
+            line-height: 1.4;
+        }
+
+        .reason-list li::before {
+            content: "⚠️";
+            position: absolute;
+            left: -0.2rem;
+            top: 0;
+        }
+
+        .pill {
+            background: #eef3fc;
+            border-radius: 2rem;
+            padding: 0.2rem 0.8rem;
+            font-size: 0.7rem;
+            display: inline-block;
+            margin: 0.2rem 0.2rem;
+        }
+
+        .initiative-block {
+            background: #fefae8;
+            border-radius: 1.2rem;
+            padding: 0.8rem;
+            margin-top: 1rem;
+        }
+
+        .progress-track {
+            background: #e2e8f0;
+            border-radius: 30px;
+            height: 6px;
+            width: 100%;
+            margin: 8px 0;
+        }
+
+        .footer-note {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.7rem;
+            color: #6c8dab;
+        }
+
+        button {
+            background: #308a72;
+            border: none;
+            padding: 0.5rem 1.2rem;
+            border-radius: 2rem;
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.15s;
+            width: 100%;
+            margin-top: 0.8rem;
+        }
+
+        button:hover {
+            background: #216b58;
+        }
+
+        @media (max-width: 880px) {
+            .stats-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .retention-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .highlight {
+            background: #e3f7f0;
+            border-radius: 1rem;
+            padding: 0.3rem 0.7rem;
+            font-size: 0.7rem;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <div class="badge">🧠 EMPLOYEE RETENTION STRATEGY · 2025</div>
+        <h1>Retention Blueprint for Tech Teams</h1>
+        <div class="sub">Data-driven analysis of turnover causes + holistic initiatives: mental health, career frameworks, virtual connection.</div>
+    </div>
+
+    <!-- Top reasons for turnover (stats) -->
+    <div class="stats-grid">
+        <div class="stat-card"><div class="stat-number">43%</div><div class="stat-label">Lack of career growth</div></div>
+        <div class="stat-card"><div class="stat-number">38%</div><div class="stat-label">Burnout / mental health</div></div>
+        <div class="stat-card"><div class="stat-number">34%</div><div class="stat-label">Low remote inclusion</div></div>
+        <div class="stat-card"><div class="stat-number">29%</div><div class="stat-label">Unclear progression path</div></div>
+    </div>
+
+    <div class="retention-grid">
+        <!-- LEFT COLUMN: Analysis + Mental Health -->
+        <div>
+            <div class="card">
+                <h2>🔍 Why Tech Talent Leaves (Root Causes)</h2>
+                <ul class="reason-list">
+                    <li><strong>Stagnation:</strong> No clear promotion track → top performers feel stuck.</li>
+                    <li><strong>Burnout epidemic:</strong> Always-on culture, blurred work-life boundaries in remote settings.</li>
+                    <li><strong>Lack of psychological safety:</strong> Isolated remote employees feel disconnected.</li>
+                    <li><strong>Compensation misalignment:</strong> Not just salary — benefits & recognition matter.</li>
+                    <li><strong>Ineffective management:</strong> 60% of exits linked to poor manager support.</li>
+                </ul>
+                <div class="initiative-block">
+                    <strong>📊 Industry benchmark:</strong> Tech turnover rate averaged 22% in 2024. Proactive retention reduces cost per hire by 2x.
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>🧘 Mental Health & Well-being Initiatives</h2>
+                <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.8rem;">
+                    <span class="pill">📅 Monthly "No-Meeting Friday"</span>
+                    <span class="pill">🧠 8 free therapy sessions (Talkspace)</span>
+                    <span class="pill">🌿 Mental health days (4 extra PTO)</span>
+                    <span class="pill">🧘 Guided meditation & yoga breaks</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" style="width: 70%; background:#308a72; height:6px; border-radius:30px;"></div></div>
+                <div style="font-size:0.7rem;">Adoption rate: 67% · Employee NPS +24 pts</div>
+                <div style="margin-top: 1rem; background:#eef3fc; border-radius:1rem; padding:0.6rem;">
+                    ✅ <strong>Manager training:</strong> Detect burnout signals, promote sustainable workload.
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>👥 Virtual Team-Building Calendar</h2>
+                <ul style="font-size:0.8rem; margin-left:1rem;">
+                    <li>🎮 Monthly game nights (Among Us, Skribbl.io)</li>
+                    <li>☕ Random coffee chats (Donut slack integration)</li>
+                    <li>🏆 Hackathon celebrations & demo days</li>
+                    <li>📖 Virtual book club (leadership & inclusion topics)</li>
+                    <li>🌍 Remote retreats (optional offsite per quarter)</li>
+                </ul>
+                <button id="teamBtn">📆 View March team event (demo)</button>
+                <div id="eventMsg" style="font-size:0.7rem; margin-top: 6px;"></div>
+            </div>
+        </div>
+
+        <!-- RIGHT COLUMN: Career Progression + Action Plan -->
+        <div>
+            <div class="card">
+                <h2>📈 Career Progression Framework</h2>
+                <div style="background: #f9fbfe; border-radius: 1rem; padding: 0.8rem;">
+                    <div><strong>🔹 IC Track (Individual Contributor):</strong> Junior → Mid → Senior → Staff → Principal</div>
+                    <div style="margin-top: 0.6rem;"><strong>🔹 Management Track:</strong> Tech Lead → EM → Senior EM → Director</div>
+                    <div class="progress-track" style="margin: 0.8rem 0;"></div>
+                    <div><strong>🎯 Key improvements:</strong></div>
+                    <ul style="margin-left: 1rem; font-size:0.75rem;">
+                        <li>Quarterly promotion cycles with transparent rubrics</li>
+                        <li>Skill development budget $2,500/year + mentorship matching</li>
+                        <li>Internal mobility program (switch teams after 12 months)</li>
+                        <li>Leadership shadowing for aspiring managers</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>📋 Strategic Retention Action Plan (90 Days)</h2>
+                <table style="width:100%; font-size:0.75rem; border-collapse: collapse;">
+                    <thead><tr style="background:#eef3fc;"><th>Phase</th><th>Actions</th><th>Success Metric</th></tr></thead>
+                    <tbody>
+                        <tr><td>Month 1</td><td>Launch mental health days, anonymous engagement survey</td><td>80% response rate</td></tr>
+                        <tr><td>Month 2</td><td>Roll out career matrix & manager training</td><td>50% of employees update IDP</td></tr>
+                        <tr><td>Month 3</td><td>Virtual team summit + pilot mentorship circles</td><td>Retention uplift +8%</td></tr>
+                    </tbody>
+                </table>
+                <div class="initiative-block" style="margin-top: 1rem;">
+                    💡 <strong>Key leading indicator:</strong> Regular stay interviews (bi-annual) to predict flight risk.
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>🏆 Recognition & Rewards (Virtual)</h2>
+                <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+                    <span class="pill">⭐ Peer shoutouts #wow-wall</span>
+                    <span class="pill">💰 Spot bonuses ($250-$1000)</span>
+                    <span class="pill">🎁 Anniversary grants</span>
+                    <span class="pill">🏅 Innovation badges</span>
+                </div>
+                <div style="margin-top: 0.8rem; font-size:0.75rem;">
+                    ✅ <strong>Impact:</strong> Recognized employees are 43% less likely to leave.
+                </div>
+                <button id="retentionSignBtn">✔️ Adopt Retention Blueprint (demo)</button>
+                <div id="retentionMsg" style="font-size:0.7rem; margin-top: 6px;"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-note">
+        🧩 Evidence-based strategy combining mental health support, clear career ladders, and virtual belonging → reduce turnover by estimated 18-25% within 2 quarters.
+    </div>
+</div>
+
+<script>
+    const teamBtn = document.getElementById('teamBtn');
+    const eventMsg = document.getElementById('eventMsg');
+    teamBtn.addEventListener('click', () => {
+        eventMsg.innerHTML = "🎉 March 25th: Virtual Escape Room + Pizza delivery stipend for all team members. RSVP sent!";
+        teamBtn.disabled = true;
+        teamBtn.style.opacity = "0.6";
+        setTimeout(() => {
+            eventMsg.innerHTML = "";
+            teamBtn.disabled = false;
+            teamBtn.style.opacity = "1";
+        }, 4000);
+    });
+
+    const retentionSign = document.getElementById('retentionSignBtn');
+    const retentionMsgDiv = document.getElementById('retentionMsg');
+    retentionSign.addEventListener('click', () => {
+        retentionMsgDiv.innerHTML = "✅ Strategy adopted. HR will implement mental health days & career framework starting next sprint.";
+        retentionSign.disabled = true;
+        retentionSign.style.opacity = "0.6";
+        setTimeout(() => {
+            retentionMsgDiv.innerHTML = "";
+            retentionSign.disabled = false;
+            retentionSign.style.opacity = "1";
+        }, 4500);
+    });
+</script>
+</body>
+</html>

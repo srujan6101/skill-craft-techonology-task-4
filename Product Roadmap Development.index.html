@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Product Roadmap · Smart Parking Assistant | 3-Month Launch Plan + MoSCoW</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #f1f5f9 0%, #e4eaef 100%);
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            padding: 2rem 1.5rem;
+            color: #1a2c38;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* header */
+        .hero {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .badge {
+            background: #1e5a6b;
+            color: #eef4ff;
+            padding: 0.3rem 1rem;
+            border-radius: 40px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 0.8rem;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #1f5e6e, #2c8b6e);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: -0.3px;
+        }
+
+        .sub {
+            color: #4f6f88;
+            margin-top: 0.3rem;
+            font-size: 0.9rem;
+        }
+
+        /* moscow grid */
+        .moscow-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .moscow-card {
+            background: white;
+            border-radius: 1.3rem;
+            padding: 0.9rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+            border-top: 5px solid;
+        }
+
+        .must { border-top-color: #e66c2c; }
+        .should { border-top-color: #2c8f6e; }
+        .could { border-top-color: #4299c1; }
+        .wont { border-top-color: #a0aec0; }
+
+        .moscow-header {
+            font-weight: 800;
+            font-size: 1rem;
+            margin-bottom: 0.6rem;
+            display: flex;
+            align-items: center;
+            gap: 0.3rem;
+        }
+
+        .moscow-list {
+            list-style: none;
+            font-size: 0.75rem;
+            line-height: 1.4;
+        }
+
+        .moscow-list li {
+            margin-bottom: 0.5rem;
+            padding-left: 1rem;
+            position: relative;
+        }
+
+        .moscow-list li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #67829c;
+        }
+
+        /* timeline roadmap */
+        .roadmap-title {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin: 1.8rem 0 1rem;
+            flex-wrap: wrap;
+        }
+
+        .timeline {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+
+        .phase-card {
+            flex: 1;
+            background: white;
+            border-radius: 1.5rem;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e2edf5;
+            transition: transform 0.1s ease;
+        }
+
+        .phase-header {
+            background: #1f5e6e;
+            color: white;
+            padding: 0.9rem;
+            text-align: center;
+            font-weight: 700;
+        }
+
+        .phase-content {
+            padding: 1rem;
+        }
+
+        .phase-milestone {
+            background: #f8fafd;
+            border-radius: 1rem;
+            padding: 0.6rem;
+            margin-bottom: 0.8rem;
+            border-left: 4px solid #2b8b6e;
+        }
+
+        .milestone-title {
+            font-weight: 700;
+            font-size: 0.8rem;
+        }
+
+        .deliverable {
+            font-size: 0.7rem;
+            color: #3f6883;
+            margin-top: 0.2rem;
+        }
+
+        .chip {
+            background: #eef2f8;
+            border-radius: 40px;
+            padding: 0.2rem 0.6rem;
+            font-size: 0.6rem;
+            display: inline-block;
+            margin-top: 0.4rem;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.7rem;
+            color: #708aa3;
+        }
+
+        @media (max-width: 880px) {
+            .moscow-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .timeline {
+                flex-direction: column;
+            }
+        }
+
+        .highlight {
+            background: #eef6f0;
+            border-radius: 0.8rem;
+        }
+        .legend {
+            display: flex;
+            gap: 1.2rem;
+            justify-content: center;
+            margin: 0.5rem 0;
+            font-size: 0.7rem;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <div class="badge">📌 PRODUCT ROADMAP · Q3 2025</div>
+        <h1>SmartPark AI Assistant: 3-Month Launch Plan</h1>
+        <div class="sub">Predictive parking availability + real-time guidance · MoSCoW prioritization & development milestones</div>
+    </div>
+
+    <!-- MoSCoW Prioritization -->
+    <div class="moscow-grid">
+        <div class="moscow-card must">
+            <div class="moscow-header">⭐ MUST HAVE</div>
+            <ul class="moscow-list">
+                <li>Real-time parking occupancy API integration</li>
+                <li>Core navigation to nearest free spot (turn-by-turn)</li>
+                <li>User authentication + saved preferences</li>
+                <li>Basic mobile app (iOS/Android MVP)</li>
+                <li>Parking session timer & payment link</li>
+            </ul>
+        </div>
+        <div class="moscow-card should">
+            <div class="moscow-header">✅ SHOULD HAVE</div>
+            <ul class="moscow-list">
+                <li>Predictive availability for next 2 hours (ML model)</li>
+                <li>Price comparison between nearby garages</li>
+                <li>In-app wallet / parking payment</li>
+                <li>Favorite spots & history dashboard</li>
+            </ul>
+        </div>
+        <div class="moscow-card could">
+            <div class="moscow-header">🔮 COULD HAVE</div>
+            <ul class="moscow-list">
+                <li>Gamification (badges for eco parking)</li>
+                <li>EV charging spot filters</li>
+                <li>Social sharing of available spots</li>
+                <li>Voice assistant integration (Siri/Google)</li>
+            </ul>
+        </div>
+        <div class="moscow-card wont">
+            <div class="moscow-header">📌 WON'T HAVE (v1)</div>
+            <ul class="moscow-list">
+                <li>Reservation of private spots</li>
+                <li>AR navigation overlay</li>
+                <li>Fleet management dashboard</li>
+                <li>Carbon offset marketplace</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Visual Roadmap: 3 months timeline -->
+    <div class="roadmap-title">
+        <h2 style="font-size: 1.4rem;">🗓️ 3-Month Feature Roadmap</h2>
+        <span class="chip">Sprint-based delivery · Milestones defined</span>
+    </div>
+    <div class="timeline">
+        <!-- Month 1: Foundation -->
+        <div class="phase-card">
+            <div class="phase-header">📆 Month 1 · Foundation & Discovery</div>
+            <div class="phase-content">
+                <div class="phase-milestone">
+                    <div class="milestone-title">🔍 Data integration & backend setup</div>
+                    <div class="deliverable">✅ Connect to city parking APIs / IoT sensors<br>✅ Build ingestion pipeline (AWS/Kafka)</div>
+                </div>
+                <div class="phase-milestone">
+                    <div class="milestone-title">📱 Mobile skeleton & auth</div>
+                    <div class="deliverable">✅ Login/Signup, basic map view, location permissions<br>✅ MVP mockups ready</div>
+                </div>
+                <div class="phase-milestone">
+                    <div class="milestone-title">⚡ Must-have features kickoff</div>
+                    <div class="deliverable">Real-time availability endpoint, route calculation prototype</div>
+                </div>
+                <div class="chip">Milestone: internal alpha v0.1</div>
+            </div>
+        </div>
+
+        <!-- Month 2: Core features & pilot -->
+        <div class="phase-card">
+            <div class="phase-header">📆 Month 2 · Core MVP & Pilot Testing</div>
+            <div class="phase-content">
+                <div class="phase-milestone">
+                    <div class="milestone-title">📍 Real-time guidance & navigation</div>
+                    <div class="deliverable">Turn-by-turn to nearest spot + dynamic rerouting</div>
+                </div>
+                <div class="phase-milestone">
+                    <div class="milestone-title">💳 Payment integration (Stripe)</div>
+                    <div class="deliverable">In-app parking fee payment, digital receipts</div>
+                </div>
+                <div class="phase-milestone">
+                    <div class="milestone-title">🧪 Beta launch with 500 test users (city zone)</div>
+                    <div class="deliverable">Collect feedback, fix critical bugs, performance tuning</div>
+                </div>
+                <div class="chip">Milestone: closed beta + should-have features 80% done</div>
+            </div>
+        </div>
+
+        <!-- Month 3: Polishing, predictive AI & public launch -->
+        <div class="phase-card">
+            <div class="phase-header">📆 Month 3 · AI Polish & Public Launch</div>
+            <div class="phase-content">
+                <div class="phase-milestone">
+                    <div class="milestone-title">🤖 Predictive availability engine</div>
+                    <div class="deliverable">ML model forecasts occupancy (2h ahead) → reduce search time</div>
+                </div>
+                <div class="phase-milestone">
+                    <div class="milestone-title">📊 Price comparison & analytics dashboard</div>
+                    <div class="deliverable">Show cost vs time trade-offs for users</div>
+                </div>
+                <div class="phase-milestone">
+                    <div class="milestone-title">🚀 Public launch (iOS/Android stores)</div>
+                    <div class="deliverable">Marketing campaign, onboarding tutorial, feedback loop</div>
+                </div>
+                <div class="chip">Milestone: v1.0 release + post-launch review</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Milestones & KPIs table (optional) -->
+    <div style="background: white; border-radius: 1.5rem; padding: 1.2rem; margin-top: 0.5rem;">
+        <h3 style="font-size: 1rem; margin-bottom: 0.8rem;">🎯 Key Milestones & Success Metrics (3-Month Horizon)</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px,1fr)); gap: 0.8rem;">
+            <div><span style="font-weight:600;">Month 1:</span> API integration completed · internal alpha</div>
+            <div><span style="font-weight:600;">Month 2:</span> Closed beta with 500 MAU · payment flow live</div>
+            <div><span style="font-weight:600;">Month 3:</span> Public launch · 5,000 downloads · avg ETA saved: 8min</div>
+        </div>
+        <div style="margin-top: 0.8rem; font-size:0.75rem; background:#eef3f7; border-radius:1rem; padding:0.6rem;">
+            📌 <strong>Definition of Done:</strong> Each milestone includes unit tests, documentation & user acceptance sign-off. Post-launch retrospective after month 3.
+        </div>
+    </div>
+
+    <!-- MoSCoW recap & timeline legend -->
+    <div class="legend">
+        <span>⭐ Must have (critical for MVP)</span> <span>✅ Should have (high value)</span> <span>🔮 Could have (nice to have)</span> <span>📌 Won't have (future)</span>
+    </div>
+    <footer>
+        🚀 Product roadmap built using MoSCoW method & sprint-based delivery | Feature launch: Smart Parking Assistant | Developed by product team · Timeline: 12 weeks
+    </footer>
+</div>
+</body>
+</html>

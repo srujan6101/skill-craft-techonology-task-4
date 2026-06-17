@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>PRD · Smart Assistant Chat | Product Requirements Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f2f5f9;
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            padding: 2rem 1.5rem;
+            color: #1e2a36;
+        }
+
+        .prd-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* header */
+        .hero {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .feature-badge {
+            background: #256f6b;
+            color: white;
+            padding: 0.3rem 1rem;
+            border-radius: 40px;
+            font-size: 0.7rem;
+            display: inline-block;
+            margin-bottom: 0.8rem;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #1f5e6b, #2f8f7a);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .version {
+            color: #6886a0;
+            font-size: 0.8rem;
+            margin-top: 0.3rem;
+        }
+
+        /* layout */
+        .prd-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.9fr;
+            gap: 1.8rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 1.6rem;
+            padding: 1.3rem 1.4rem;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.03);
+            border: 1px solid #e4ebf2;
+            margin-bottom: 1.5rem;
+        }
+
+        .card h2 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            border-left: 4px solid #2f8f7a;
+            padding-left: 0.7rem;
+        }
+
+        .user-story {
+            background: #f9fbfe;
+            border-radius: 1rem;
+            padding: 0.7rem;
+            margin-bottom: 0.8rem;
+            border-left: 3px solid #2f8f7a;
+            font-size: 0.8rem;
+        }
+
+        .kpi-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+
+        .kpi-pill {
+            background: #eef3fc;
+            border-radius: 2rem;
+            padding: 0.3rem 1rem;
+            font-size: 0.75rem;
+        }
+
+        /* wireframe section */
+        .wireframe {
+            background: #fefcf5;
+            border-radius: 1.4rem;
+            padding: 1rem;
+            border: 1px dashed #afc6d9;
+            margin-top: 0.5rem;
+        }
+
+        .mockup-phone {
+            background: #1a2a2f;
+            border-radius: 2rem;
+            padding: 1rem 0.8rem;
+            max-width: 320px;
+            margin: 0 auto;
+            box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+        }
+
+        .chat-header {
+            background: #2f8f7a;
+            border-radius: 1.2rem 1.2rem 0 0;
+            padding: 0.5rem;
+            text-align: center;
+            color: white;
+            font-weight: 600;
+            font-size: 0.8rem;
+        }
+
+        .chat-body {
+            background: #eef2f5;
+            height: 260px;
+            border-radius: 0.8rem;
+            padding: 0.5rem;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .bubble-user {
+            background: #2f8f7a;
+            color: white;
+            align-self: flex-end;
+            padding: 0.4rem 0.8rem;
+            border-radius: 1rem 1rem 0.2rem 1rem;
+            font-size: 0.7rem;
+            max-width: 80%;
+        }
+
+        .bubble-bot {
+            background: white;
+            border: 1px solid #cddfe8;
+            align-self: flex-start;
+            padding: 0.4rem 0.8rem;
+            border-radius: 1rem 1rem 1rem 0.2rem;
+            font-size: 0.7rem;
+            max-width: 85%;
+        }
+
+        .chat-input-mock {
+            background: white;
+            border-radius: 2rem;
+            margin-top: 8px;
+            display: flex;
+            padding: 0.3rem 0.6rem;
+            gap: 6px;
+        }
+
+        .mock-input {
+            background: #f0f4f9;
+            flex: 1;
+            border-radius: 2rem;
+            height: 28px;
+        }
+
+        .send-mock {
+            background: #2f8f7a;
+            width: 32px;
+            border-radius: 30px;
+        }
+
+        .wireframe-caption {
+            text-align: center;
+            font-size: 0.7rem;
+            margin-top: 0.5rem;
+            color: #6e8da8;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.75rem;
+        }
+
+        th, td {
+            padding: 10px 8px;
+            text-align: left;
+            border-bottom: 1px solid #e0e8f0;
+        }
+
+        th {
+            background: #eef3fa;
+            font-weight: 700;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.7rem;
+            color: #7c98b3;
+        }
+
+        @media (max-width: 900px) {
+            .prd-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="prd-container">
+    <div class="hero">
+        <div class="feature-badge">📄 PRODUCT REQUIREMENTS DOCUMENT · v1.0</div>
+        <h1>In-App Smart Assistant Chat</h1>
+        <div class="version">Feature: AI-powered contextual help & task automation | Release: Q4 2025</div>
+    </div>
+
+    <div class="prd-grid">
+        <!-- LEFT COLUMN: Purpose, User Stories, Requirements -->
+        <div>
+            <div class="card">
+                <h2>🎯 1. Purpose & Vision</h2>
+                <p style="font-size:0.85rem; line-height:1.4;">The In-App Smart Assistant Chat reduces user friction by providing instant, personalized support and task guidance (booking, FAQs, troubleshooting) without leaving the app. It increases engagement & reduces support tickets by 30%.</p>
+            </div>
+
+            <div class="card">
+                <h2>👥 2. User Stories</h2>
+                <div class="user-story">📌 As a <strong>new user</strong>, I want to ask “How do I reset my password?” and get step-by-step instructions immediately.</div>
+                <div class="user-story">📌 As a <strong>frequent driver</strong>, I want to ask “Find nearest EV parking” and receive live spots & navigation.</div>
+                <div class="user-story">📌 As a <strong>premium user</strong>, I want to request “Book a spot for tomorrow 9 AM” via chat, so I don’t have to navigate menus.</div>
+                <div class="user-story">📌 As a <strong>support agent</strong>, I want chat context to be saved, so handoffs are seamless.</div>
+            </div>
+
+            <div class="card">
+                <h2>⚙️ 3. Functional Requirements (FR)</h2>
+                <ul style="font-size:0.8rem; margin-left:1.2rem; line-height:1.5;">
+                    <li><strong>FR-01:</strong> Chat widget accessible from any screen (floating button or bottom bar).</li>
+                    <li><strong>FR-02:</strong> Natural language understanding for parking-related intents (availability, price, reservations, FAQs).</li>
+                    <li><strong>FR-03:</strong> Quick reply chips for common actions: “Find parking”, “My tickets”, “Report issue”.</li>
+                    <li><strong>FR-04:</strong> Integration with backend APIs to fetch real-time parking data & user context (location, past bookings).</li>
+                    <li><strong>FR-05:</strong> Ability to escalate to human agent with chat transcript.</li>
+                    <li><strong>FR-06:</strong> Support markdown & links in bot messages (e.g., open map).</li>
+                    <li><strong>FR-07:</strong> Store conversation history for 30 days (privacy-compliant).</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>📊 4. Success Metrics (KPIs)</h2>
+                <div class="kpi-list">
+                    <span class="kpi-pill">✅ CSAT score ≥ 4.5/5</span>
+                    <span class="kpi-pill">✅ 40% reduction in support tickets</span>
+                    <span class="kpi-pill">✅ < 3 sec avg response time</span>
+                    <span class="kpi-pill">✅ 60% user engagement (monthly active chat users)</span>
+                    <span class="kpi-pill">✅ 25% task completion via chat (vs menus)</span>
+                </div>
+                <div style="margin-top: 6px;"><strong>Tracking:</strong> Amplitude / Mixpanel + customer satisfaction survey post-chat.</div>
+            </div>
+        </div>
+
+        <!-- RIGHT COLUMN: Wireframe & additional details -->
+        <div>
+            <div class="card">
+                <h2>📱 5. Basic Wireframe (Chat UI)</h2>
+                <div class="wireframe">
+                    <div class="mockup-phone">
+                        <div class="chat-header">✨ Smart Assistant · Ask me anything</div>
+                        <div class="chat-body">
+                            <div class="bubble-bot">👋 Hi! Need parking help? Ask me about availability, pricing, or reservations.</div>
+                            <div class="bubble-user">📍 Find free spots near Union Square</div>
+                            <div class="bubble-bot">🔍 Found 3 options: <br/> • Main Garage: 12 spots, $4/hr <br/> • Street (5min walk): 2 free spots. <br/> ➡️ Show map?</div>
+                            <div class="bubble-user">Yes, navigate to street spot</div>
+                            <div class="bubble-bot">🗺️ Opening directions... Estimated arrival 4 min.</div>
+                        </div>
+                        <div class="chat-input-mock">
+                            <div class="mock-input"></div>
+                            <div class="send-mock"></div>
+                        </div>
+                    </div>
+                    <div class="wireframe-caption">↑ Wireframe: Conversational interface with quick actions & live data integration.</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>✅ 6. Acceptance Criteria (Sample)</h2>
+                <ul style="font-size:0.75rem; margin-left:1rem;">
+                    <li>User can open chat and receive contextual greeting (location-based).</li>
+                    <li>When user types “book spot”, system checks availability & confirms booking.</li>
+                    <li>If bot cannot answer, fallback to “connect to agent” within 2 clicks.</li>
+                    <li>All responses appear with typing indicator & error recovery.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>🔗 7. Dependencies & Risks</h2>
+                <table>
+                    <tr><th>Dependency</th><th>Mitigation</th></tr>
+                    <tr><td>Parking API uptime</td><td>Cache + failover messages</td></tr>
+                    <tr><td>NLP model accuracy</td><td>Human fallback & continuous training</td></tr>
+                    <tr><td>Mobile network latency</td><td>Optimistic UI + offline mode</td></tr>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Additional Release Milestones -->
+    <div class="card" style="margin-top: 0.2rem;">
+        <h2>📅 Release Milestones (MoSCoW Recap)</h2>
+        <div style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between;">
+            <div><strong>⭐ Must have:</strong> Basic Q&A + parking availability & navigation</div>
+            <div><strong>✅ Should have:</strong> Booking integration & quick replies</div>
+            <div><strong>🔮 Could have:</strong> Voice input & sentiment analysis</div>
+            <div><strong>📌 Won't have:</strong> Multi-language for v1</div>
+        </div>
+        <hr style="margin: 0.8rem 0; border-color:#e2ecf3;">
+        <div style="font-size:0.75rem;"><strong>PRD Owner:</strong> Product Team · Last updated: March 2025 · Stakeholder sign-off pending</div>
+    </div>
+    <footer>
+        🧩 Full PRD for Smart Assistant Chat feature · Includes user stories, functional specs, KPI framework, and low-fidelity wireframe.
+    </footer>
+</div>
+</body>
+</html>

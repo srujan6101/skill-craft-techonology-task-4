@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Job Description · Full Stack Developer (Mid-Level) | TechCorp</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #f2f5f9 0%, #e6edf4 100%);
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+            padding: 2rem 1.5rem;
+            color: #1a2a36;
+        }
+
+        .jd-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Header */
+        .hero {
+            background: white;
+            border-radius: 2rem;
+            padding: 1.8rem 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 12px 24px -12px rgba(0, 0, 0, 0.08);
+            border: 1px solid #e2edf2;
+        }
+
+        .company-badge {
+            display: inline-block;
+            background: #1e4a6b;
+            color: white;
+            font-size: 0.7rem;
+            padding: 0.2rem 0.8rem;
+            border-radius: 30px;
+            margin-bottom: 0.8rem;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #1f4e6b, #2c7a6e);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .job-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin: 1rem 0 0.5rem;
+            font-size: 0.85rem;
+            color: #4a6f8a;
+        }
+
+        /* Grid Layout */
+        .jd-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.9fr;
+            gap: 1.8rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 1.6rem;
+            padding: 1.5rem;
+            margin-bottom: 1.8rem;
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.03);
+            border: 1px solid #e9f0f5;
+        }
+
+        .card h2 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            border-left: 4px solid #2c7a6e;
+            padding-left: 0.8rem;
+        }
+
+        .skill-tag {
+            background: #eef3fc;
+            border-radius: 2rem;
+            padding: 0.3rem 0.9rem;
+            font-size: 0.75rem;
+            font-weight: 500;
+            display: inline-block;
+            margin: 0.2rem 0.3rem;
+        }
+
+        .perk-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 0.8rem;
+        }
+
+        .perk-item {
+            background: #fef7e0;
+            border-radius: 2rem;
+            padding: 0.3rem 1rem;
+            font-size: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .salary-range {
+            background: #eaf4ed;
+            border-radius: 1.2rem;
+            padding: 1rem;
+            text-align: center;
+            margin: 1rem 0;
+        }
+
+        .salary-number {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: #1f6e5c;
+        }
+
+        button {
+            background: #1f6e5c;
+            border: none;
+            padding: 0.7rem 1.2rem;
+            border-radius: 2rem;
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            font-size: 0.9rem;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background: #0f5546;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.7rem;
+            color: #6c8faa;
+        }
+
+        @media (max-width: 880px) {
+            .jd-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .responsibility-list, .qualification-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .responsibility-list li, .qualification-list li {
+            margin-bottom: 0.6rem;
+            padding-left: 1.2rem;
+            position: relative;
+            font-size: 0.85rem;
+            line-height: 1.4;
+        }
+
+        .responsibility-list li::before, .qualification-list li::before {
+            content: "▹";
+            position: absolute;
+            left: 0;
+            color: #2c7a6e;
+        }
+    </style>
+</head>
+<body>
+<div class="jd-container">
+    <!-- Hero -->
+    <div class="hero">
+        <div class="company-badge">🚀 TECH CORP · PRODUCT LED GROWTH</div>
+        <h1>Full Stack Developer (Mid-Level)</h1>
+        <div class="job-meta">
+            <span>📍 Remote · Hybrid (San Francisco / Austin / NYC)</span>
+            <span>⏳ Full-Time · Permanent</span>
+            <span>📅 Posted: March 2025</span>
+        </div>
+        <p style="margin-top: 1rem; font-size:0.9rem; color:#345a73;">Join our team to build scalable web applications that serve millions of users. We're looking for a product-minded engineer who thrives in a collaborative environment.</p>
+    </div>
+
+    <div class="jd-grid">
+        <!-- LEFT COLUMN: Responsibilities, Skills -->
+        <div>
+            <div class="card">
+                <h2>📋 Key Responsibilities</h2>
+                <ul class="responsibility-list">
+                    <li>Design, develop, and maintain full-stack features using React, Node.js, and TypeScript.</li>
+                    <li>Collaborate with product managers and designers to translate requirements into technical specifications.</li>
+                    <li>Build reusable UI components and optimize backend APIs for performance (REST + GraphQL).</li>
+                    <li>Write unit/integration tests (Jest, React Testing Library) and participate in code reviews.</li>
+                    <li>Debug production issues, monitor system health, and improve reliability (Datadog, Sentry).</li>
+                    <li>Mentor junior developers and contribute to engineering best practices.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>🛠️ Technical Skills (Must-Have)</h2>
+                <div>
+                    <span class="skill-tag">JavaScript / TypeScript</span>
+                    <span class="skill-tag">React.js + Hooks</span>
+                    <span class="skill-tag">Node.js (Express/NestJS)</span>
+                    <span class="skill-tag">PostgreSQL / MongoDB</span>
+                    <span class="skill-tag">Git & GitHub Actions</span>
+                    <span class="skill-tag">REST / GraphQL</span>
+                    <span class="skill-tag">Docker</span>
+                    <span class="skill-tag">AWS (EC2, S3, Lambda)</span>
+                </div>
+                <div style="margin-top: 1rem;">
+                    <strong>➕ Nice to have:</strong> Next.js, Tailwind, CI/CD pipelines, Redis, Kubernetes.
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>🧠 Soft Skills & Mindset</h2>
+                <ul class="qualification-list">
+                    <li>Strong problem-solving & analytical thinking.</li>
+                    <li>Excellent communication (written/verbal) for cross-team collaboration.</li>
+                    <li>Self-starter with a growth mindset & comfort with ambiguity.</li>
+                    <li>Empathy for users and ability to balance speed vs. quality.</li>
+                    <li>Open to giving and receiving constructive feedback.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- RIGHT COLUMN: Qualifications, Salary, Perks -->
+        <div>
+            <div class="card">
+                <h2>📌 Qualifications & Experience</h2>
+                <ul class="qualification-list">
+                    <li>3+ years of professional experience in full-stack development.</li>
+                    <li>Bachelor's degree in Computer Science, Engineering, or equivalent experience.</li>
+                    <li>Proven track record of shipping production-grade features.</li>
+                    <li>Understanding of database design & query optimization.</li>
+                    <li>Familiarity with agile methodologies (Scrum/Kanban).</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>💰 Salary & Compensation</h2>
+                <div class="salary-range">
+                    <div class="salary-number">$115,000 – $145,000</div>
+                    <div style="font-size:0.75rem;">Base salary + equity package (0.05% – 0.15%)</div>
+                </div>
+                <div><strong>🏦 Benefits & Perks:</strong></div>
+                <div class="perk-list">
+                    <div class="perk-item">🏥 Full medical/dental/vision</div>
+                    <div class="perk-item">📈 401(k) matching up to 5%</div>
+                    <div class="perk-item">🏖️ Unlimited PTO + 12 holidays</div>
+                    <div class="perk-item">💻 Home office stipend ($800)</div>
+                    <div class="perk-item">📚 Learning budget $2k/year</div>
+                    <div class="perk-item">🎧 Free access to courses & conferences</div>
+                    <div class="perk-item">🧘 Wellness stipend / gym membership</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>🌟 Why Join TechCorp?</h2>
+                <ul class="qualification-list">
+                    <li>🚀 High-impact role with direct influence on product roadmap.</li>
+                    <li>🌍 Remote-first culture with periodic team offsites.</li>
+                    <li>⚡ Modern tech stack & autonomy to choose tools.</li>
+                    <li>🏆 Transparent career progression (Junior → Lead → Staff).</li>
+                    <li>❤️ Diversity & inclusion focused environment.</li>
+                </ul>
+                <button id="applyBtn">📩 Apply Now · Submit your CV</button>
+                <div id="applyMessage" style="margin-top: 10px; font-size:0.7rem; text-align:center;"></div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        📊 Industry research: Salary data based on levels.fyi & Glassdoor (mid-level full stack, US remote). TechCorp is an equal-opportunity employer.
+    </footer>
+</div>
+
+<script>
+    const applyBtn = document.getElementById('applyBtn');
+    const msgDiv = document.getElementById('applyMessage');
+    applyBtn.addEventListener('click', () => {
+        msgDiv.innerHTML = "✅ Application demo: Your interest has been recorded! (Simulated) We'll contact you within 3 days.";
+        msgDiv.style.color = "#1f6e5c";
+        applyBtn.disabled = true;
+        applyBtn.style.opacity = "0.6";
+        setTimeout(() => {
+            msgDiv.innerHTML = "";
+            applyBtn.disabled = false;
+            applyBtn.style.opacity = "1";
+        }, 4000);
+    });
+</script>
+</body>
+</html>
